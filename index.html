@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>light box animation</title>
+  <style>
+    body{
+      text-align:center;
+    }
+    a img{
+      height: 40vh;
+      width: 20vw;
+      transition: transform 0.3s ease;
+    }
+    a img:hover{
+      transform: scale(1.1);
+    }
+    .lightbox{
+      background-color: rgba(0,0,0,0.8);
+      position: absolute;
+      height: 100vh;
+      width: 100vw;
+      top:0;
+      left:0;
+      opacity:0;
+      pointer-events: none;
+      transition: opacity 0.8s ease;
+
+    }
+    .lightbox img{
+      height:40%;
+      width: 20%;
+    }
+    .lightbox:target{
+      opacity:1 ;
+      pointer-events: auto;
+    }
+    .close{
+      position: absolute;
+      top:0;
+      left:0;
+      height:100%;
+      width:100%;
+    }
+  </style>
+</head>
+<body>
+  <a href="#img1"><img src="discord.png" alt="insta"></a>
+  <a href="#img2"><img src="ai.jpeg" alt="fb"></a>
+  <a href="#img3"><img src="brain.jpeg" alt="twitter"></a>
+  <a href="#img4"><img src="browser.jpeg" alt="twitter"></a>
+  <a href="#img5"><img src="dribbble.jpeg" alt="twitter"></a>
+  <a href="#img6"><img src="looka.png" alt="twitter"></a>
+  <a href="#img7"><img src="telegram.png" alt="twitter"></a>
+  <a href="#img8"><img src="wiki.png" alt="twitter"></a>
+  
+
+  <div class="lightbox" id="img1">
+    <a href="#" class="close"></a>
+    <img src="discord.png" alt="insta">
+  </div>
+  <div class="lightbox" id="img2">
+    <a href="#" class="close"></a>
+    <img src="ai.jpeg" alt="fb">
+  </div>
+  <div class="lightbox" id="img3">
+    <a href="#" class="close"> </a>
+    <img src="brain.jpeg" alt="twitter">
+  </div>
+  <div class="lightbox" id="img4">
+    <a href="#" class="close"> </a>
+    <img src="browser.jpeg" alt="twitter">
+  </div>
+  <div class="lightbox" id="img5">
+    <a href="#" class="close"> </a>
+    <img src="dribbble.jpeg" alt="twitter">
+  </div>
+  <div class="lightbox" id="img6">
+    <a href="#" class="close"> </a>
+    <img src="looka.png" alt="twitter">
+  </div>
+  <div class="lightbox" id="img7">
+    <a href="#" class="close"> </a>
+    <img src="telegram.png" alt="twitter">
+  </div>
+  <div class="lightbox" id="img8">
+    <a href="#" class="close"> </a>
+    <img src="wiki.png" alt="twitter">
+  </div>
+  
+</body>
+</html>
